@@ -1,3 +1,5 @@
+> **Moved.** This code now lives in [Open-FPV-Timer/oft](https://github.com/Open-FPV-Timer/oft/tree/main/spec), with its history. This repo is archived and no longer updated. Firmware downloads: [oft.reconfpv.com](https://oft.reconfpv.com/).
+
 # OFT spec and research
 
 Notes from 2026-11-08 on building better and cheaper FPV timer hardware for Grid.
